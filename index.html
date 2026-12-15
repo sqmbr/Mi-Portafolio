@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta
+			name="description"
+			content="Portafolio personal y galería de proyectos web"
+		/>
+		<meta name="keywords" content="portafolio, web, desarrollo, HTML, CSS, proyectos" />
+		<meta name="author" content="Aimar" />
+		<title>Mi portafolio | Desarrollo Web</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<!-- CABECERA Y NAVEGACIÓN-->
+		<header class="header">
+			<div class="container header-content">
+				<a href="#" class="logo">MiPortafolio</a>
+				<nav aria-label="Menú principal">
+					<ul class="nav-list">
+						<li>
+							<a href="#hero">Inicio</a>
+						</li>
+						<li>
+							<a href="#sobre-mi">Sobre mí</a>
+						</li>
+						<li>
+							<a href="#portafolio">Portafolio</a>
+						</li>
+						<li>
+							<a href="#contacto">Contacto</a>
+						</li>
+					</ul>
+				</nav>
+			</div>
+		</header>
+	    <!-- CONTENIDO PRINCIPAL -->
+		<main>
+			<!-- SECCIÓN HERO -->
+			<section id="hero" class="hero">
+				<div class="container hero-content">
+					<h1>Hola, soy Aimar</h1>
+					<p>Desarrollador web apasionado por crear interfaces limpias, modernas y funcionales.</p>
+					<a href="#portafolio" class="btn">Ver mis proyectos</a>
+				</div>
+			</section>
+			<!-- SECCIÓN SOBRE MÍ -->
+			<section id="sobre-mi" class="section">
+				<div class="container">
+					<h2>Sobre mí</h2>
+					<p class="about-text">Soy un estudiante de desarrollado web enfocado en construir sitios accesibles y adaptables a cualquier dispositivo. Me encanta poder transformar mis ideas en páginas web reales y poder motivar a otros a hacer lo mismo utilizando HTML y CSS.</p>
+				</div>
+			</section>
+			<!-- SECCIÓN PORTAFOLIO -->
+			<section id="portafolio" class="section bg-alt">
+				<div class="container">
+					<h2>Portafolio</h2>
+					<div class="portfolio-grid">
+						<article class="portfolio-card">
+							<img src="/assets/PROYECTO·BMW.png" alt="Proyecto 1" />
+							<div class="card-body">
+								<h3>Proyecto 1</h3>
+								<p>Diseño de página sobre BMW y sus mejores modelos.</p>
+							</div>
+						</article>
+
+						<article class="portfolio-card">
+							<img src="proyecto2.jpg" alt="Proyecto 2" />
+							<div class="card-body">
+								<h3>Proyecto 2</h3>
+								<p>Desarrollo de una aplicación web interactiva.</p>
+							</div>
+						</article>
+
+						<article class="portfolio-card">
+							<img src="proyecto3.jpg" alt="Proyecto 3" />
+							<div class="card-body">
+								<h3>Proyecto 3</h3>
+								<p>Creación de un blog personal con diseño responsivo.</p>
+							</div>
+						</article>
+					</div>
+				</div>
+			</section>
+
+			<!-- SECCIÓN CONTACTO -->
+			<section id="contacto" class="section">
+				<div class="container">
+					<h2>Contacto</h2>
+					<form class="contact-form" action="#"
+					method="post">
+						<label for="nombre">Nombre:</label>
+						<input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
+
+						<label for="email">Correo electrónico:</label>
+						<input type="email" id="email" name="email" placeholder="Tu@email.com" required />
+
+						<label for="mensaje">Mensaje:</label>
+						<textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+						
+						<button type="submit" class="btn">Enviar mensaje</button>
+					</form>
+					<p>¿Tienes un proyecto en mente? ¡Contáctame!</p>
+				</div>
+			</section>
+        </main>
+		<!-- PIE DE PÁGINA -->
+		<footer class="footer">
+			<div class="container footer-content">
+				<p>&copy; 2026 Aimar · Todos los derechos reservados.</p>
+				<ul class="social-links">
+					<li><a href="https://www.linkedin.com/in/aimar-alonso-de-la-rosa-a56708357/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><img src="/assets/LINKEDINICON.png" alt="LinkedIn" /></a></li>
+					<li><a href="https://github.com/sqmbr" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><img src="/assets/GITHUBICON.png" alt="GitHub" /></a></li>
+				</ul>
+			</div>
+		</footer>
+	</body>
+</html>
